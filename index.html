@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>InkBridge download</title>
+<title>Farclose download</title>
 <meta name="description" content="Your phone as a pen, handwriting keyboard and screen remote for your computer. Download for Windows, macOS, Linux and Android.">
-<meta property="og:title" content="InkBridge: your phone, your computer's pen">
+<meta property="og:title" content="Farclose: your phone, your computer's pen">
 <meta property="og:description" content="Draw, write and control your computer from your phone. No account, no cloud.">
 <link rel="icon" type="image/png" href="icon.png?v=0.19.2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -198,7 +198,7 @@
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="#top"><img src="icon.png?v=0.19.2" alt="">InkBridge <span class="chip" id="ver">latest</span></a>
+    <a class="brand" href="#top"><img src="icon.png?v=0.19.2" alt="">Farclose <span class="chip" id="ver">latest</span></a>
     <div class="links"><a href="#demo">See it</a><a href="#features">Features</a><a href="#start">How to start</a></div>
     <a class="get" href="#download">Download</a>
   </div>
@@ -212,7 +212,7 @@
         <h1 class="reveal">Your phone,<br>your computer's <span class="rotor" id="rotor"><span>pen.</span><span>keyboard.</span><span>remote.</span><span>mouse.</span></span></h1>
         <p class="lead reveal">Draw, write and control your computer from your phone. Handwriting turns into typed text, your computer's screen comes to your hand, and everything stays between your two devices.</p>
         <div class="cta reveal">
-          <a class="btn primary" id="hero-dl" href="#download"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span><span id="hero-label">Download InkBridge</span><small id="hero-sub">Windows · macOS · Linux · Android</small></span></a>
+          <a class="btn primary" id="hero-dl" href="#download"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span><span id="hero-label">Download Farclose</span><small id="hero-sub">Windows · macOS · Linux · Android</small></span></a>
           <a class="btn ghost" href="#demo">See how it works</a>
         </div>
       </div>
@@ -306,7 +306,7 @@
         <h3 class="reveal"><span class="pill">Create</span>Draw and write</h3>
         <div class="features">
           <div class="feature reveal"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 20 4-1 11-11-3-3L5 16z"/></svg></div><b>Pen tablet</b><span>Use the phone like a drawing tablet for any app on your computer. Great for signing documents and sketching.</span></div>
-          <div class="feature reveal"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V5h16v2M9 19h6M12 5v14"/></svg></div><b>Handwriting into text</b><span>Write with your finger; InkBridge reads it and types the words into the app that's open, like a keyboard.</span></div>
+          <div class="feature reveal"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V5h16v2M9 19h6M12 5v14"/></svg></div><b>Handwriting into text</b><span>Write with your finger; Farclose reads it and types the words into the app that's open, like a keyboard.</span></div>
           <div class="feature reveal"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9M3 4v5h5"/></svg></div><b>Undo and alternatives</b><span>Typed the wrong word? Undo it, or tap one of the other readings it offers.</span></div>
         </div>
       </div>
@@ -378,17 +378,19 @@
         <article class="plat reveal" data-os="android">
           <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
           <h3>Android</h3>
-          <p>Android 10 or later. Allow installing apps from your browser when asked. Or use the web page.</p>
+          <p>Android 10 or later on 64-bit ARM phones. You can also use the web page your computer serves.</p>
           <a class="dl" data-file="\.apk$" aria-disabled="true"><b>Download .apk</b> <span>—</span></a>
         </article>
         <article class="plat reveal" data-os="iphone">
           <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5h4"/></svg></div>
           <h3>iPhone</h3>
-          <p>Nothing to install: on your computer choose Pair → Web page and scan its code. Add it to your Home Screen and it opens like an app.</p>
+          <p>On your computer choose Pair → Web page and scan its code. The optional iOS 16+ app download requires signing before installation.</p>
           <a class="dl alt" href="#start"><b>How it works</b> <span>↓</span></a>
+          <a class="dl alt" data-file="-iPhone-unsigned\.ipa$" aria-disabled="true"><b>Unsigned .ipa</b> <span>—</span></a>
         </article>
       </div>
       <p class="hint reveal" id="dl-note" style="margin-top:14px"></p>
+      <p class="hint reveal"><a href="https://github.com/D9-cell/inkbridge-releases/releases/latest">Release notes and all files on GitHub</a></p>
     </section>
 
     <section id="start">
@@ -396,7 +398,7 @@
       <p class="sec-lead reveal">About two minutes, once.</p>
       <div class="steps">
         <div class="step reveal"><b>Install on your computer</b><span>Pick your system above and open the download.</span></div>
-        <div class="step reveal"><b>Choose Pair</b><span>InkBridge shows a QR code and a 6-digit code.</span></div>
+        <div class="step reveal"><b>Choose Pair</b><span>Farclose shows a QR code and a 6-digit code.</span></div>
         <div class="step reveal"><b>Scan it with your phone</b><span>The Android app, or simply the web page it opens: nothing to install on iPhone.</span></div>
       </div>
       <div class="band reveal">
@@ -405,7 +407,7 @@
       </div>
     </section>
 
-    <footer><span id="foot-ver">InkBridge</span><span>No account · No cloud · Updates itself</span></footer>
+    <footer><span id="foot-ver">Farclose</span><span>No account · No cloud · Updates itself</span></footer>
   </div>
 </main>
 
@@ -437,7 +439,7 @@
     function fill(rel) {
       var v = rel.tag_name.replace(/^v/, "");
       document.getElementById("ver").textContent = "v" + v;
-      document.getElementById("foot-ver").textContent = "InkBridge " + v + " · " + new Date(rel.published_at).toLocaleDateString();
+      document.getElementById("foot-ver").textContent = "Farclose " + v + " · " + new Date(rel.published_at).toLocaleDateString();
       document.querySelectorAll(".dl[data-file]").forEach(function (a) {
         var re = new RegExp(a.dataset.file), f = rel.assets.filter(function (x) { return re.test(x.name); })[0];
         if (!f) return;
@@ -446,7 +448,7 @@
         a.querySelector("span").textContent = mb(f.size);
       });
       var first = mine && mine.querySelector(".dl[data-file]:not([aria-disabled])");
-      if (first) {
+      if (first && os !== "iphone") {
         document.getElementById("hero-dl").href = first.href;
         document.getElementById("hero-label").textContent = "Download for " + NAMES[os];
         document.getElementById("hero-sub").textContent = "Version " + v + " · " + first.querySelector("span").textContent;
@@ -459,7 +461,7 @@
     fetch("https://api.github.com/repos/" + REPO + "/releases/latest", { headers: { Accept: "application/vnd.github+json" } })
       .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
       .then(fill)
-      .catch(function () { document.getElementById("dl-note").textContent = "The first version is on its way. Check back in a little while."; });
+      .catch(function () { document.getElementById("dl-note").textContent = "The download list could not load. Open the latest release on GitHub below."; });
 
     // Cycles the last word of the headline.
     var words = [].slice.call(document.querySelectorAll("#rotor span")), w = 0;
